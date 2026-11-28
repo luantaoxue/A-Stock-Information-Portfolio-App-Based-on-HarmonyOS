@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 2,
+  "status": "ok",
+  "producer": {
+    "tool": "recognize_ui_components",
+    "model": "Qwen3_5_397B_A17B_w8a8_single",
+    "invocationId": "5ec04680-3d5b-4389-bcff-894d27584b38",
+    "createdAt": "2026-11-21T07:53:03.103Z"
+  },
+  "inputs": {
+    "image": {
+      "path": "screenshots/step6_card1_added.png",
+      "sha256": "27beaaf0592a4d582707b75ba325932dd54cb4f03ceae1ae8361b07e8e2da8bf"
+    },
+    "requirements": {
+      "text": "这是HarmonyOS点击\"添加至桌面\"后的桌面截图（画布1260×2720）。请判断：1) 卡片选择弹窗是否已关闭；2) 桌面上是否新增了一张卡片，卡片的位置（像素bounds）、大小（占屏幕比例，判断是2×2小卡还是2×4宽卡或4×4大卡）、卡片显示的内容（股票名称/价格/涨跌幅等文字）；3) 桌面上原有其他卡片/图标的情况。",
+      "sha256": "654d96c94396b051654a73986b761b1e6eabc095615b3b9a84a4514ba6d82290"
+    }
+  },
+  "analysis": {
+    "canvas": {
+      "width": 1260,
+      "height": 2720
+    },
+    "visible_components": [
+      {
+        "id": "component-1",
+        "name": "状态栏",
+        "visual_evidence": "屏幕顶部显示时间03:52，以及右侧的Wi-Fi、信号和电池图标。",
+        "component_candidates": [
+          {
+            "name": "StatusBar",
+            "confidence": 0.95,
+            "reason": "ArkUI中用于显示系统状态信息的标准区域。"
+          }
+        ]
+      },
+      {
+        "id": "component-2",
+        "name": "应用图标",
+        "visual_evidence": "屏幕顶部排列的四个蓝色方形图标（联系人、鸿绘、鸿股通等）以及底部的电话和浏览器图标。",
+        "component_candidates": [
+          {
+            "name": "GridItem",
+            "confidence": 0.9,
+            "reason": "桌面图标通常作为Grid布局中的GridItem存在。"
+          },
+          {
+            "name": "Image",
+            "confidence": 0.8,
+            "reason": "图标本身是图像资源。"
+          }
+        ]
+      },
+      {
+        "id": "component-3",
+        "name": "服务卡片（左侧）",
+        "visual_evidence": "左侧黑色背景的卡片，显示“默认自选”、“上证指”、“贵州茅”等股票信息。",
+        "component_candidates": [
+          {
+            "name": "ServiceCard",
+            "confidence": 0.95,
+            "reason": "这是HarmonyOS桌面服务卡片的典型样式。"
+          },
+          {
+            "name": "Column",
+            "confidence": 0.8,
+            "reason": "卡片内部内容通常使用Column进行垂直布局。"
+          }
+        ]
+      },
+      {
+        "id": "component-4",
+        "name": "服务卡片（右侧）",
+        "visual_evidence": "右侧白色背景的卡片，显示“招商银行”、“38.95”等股票信息。",
+        "component_candidates": [
+          {
+            "name": "ServiceCard",
+            "confidence": 0.95,
+            "reason": "这是HarmonyOS桌面服务卡片的典型样式。"
+          },
+          {
+            "name": "Column",
+            "confidence": 0.8,
+            "reason": "卡片内部内容通常使用Column进行垂直布局。"
+          }
+        ]
+      },
+      {
+        "id": "component-5",
+        "name": "页面指示器",
+        "visual_evidence": "屏幕底部中央的三个小圆点，指示当前页面位置。",
+        "component_candidates": [
+          {
+            "name": "Indicator",
+            "confidence": 0.9,
+            "reason": "ArkUI中用于显示分页或轮播进度的组件。"
+          }
+        ]
+      },
+      {
+        "id": "component-6",
+        "name": "Dock栏",
+        "visual_evidence": "屏幕最底部的灰色区域，包含电话和浏览器图标。",
+        "component_candidates": [
+          {
+            "name": "Row",
+            "confidence": 0.8,
+            "reason": "Dock栏通常使用Row布局来排列图标。"
+          }
+        ]
+      }
+    ],
+    "global_observations": [
+      "界面显示为HarmonyOS桌面，包含两个2x2尺寸的股票服务卡片。",
+      "卡片选择弹窗已关闭，当前处于桌面主视图。",
+      "新增的卡片为右侧的“招商银行”卡片和左侧的“默认自选”卡片（或其中之一为新增，视操作前状态而定，但视觉上均清晰可见）。"
+    ],
+    "uncertainties": []
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 2,
+  "status": "ok",
+  "producer": {
+    "tool": "recognize_ui_components",
+    "model": "Qwen3_5_397B_A17B_w8a8_single",
+    "invocationId": "722f0aff-9f54-49db-92e3-7a4934dddb76",
+    "createdAt": "2026-11-21T08:00:38.421Z"
+  },
+  "inputs": {
+    "image": {
+      "path": "screenshots/step10_state.png",
+      "sha256": "f1d35a0fe23212af22ae6b01bb37923413abbcabe043059666b3b5c597a4ce4e"
+    },
+    "requirements": {
+      "text": "HarmonyOS桌面截图（1260×2720）。请仅回答以下问题，不要列组件清单：1) 右侧招商银行卡片周围是否可见蓝色边框和圆形拖拽手柄？2) 手柄具体在卡片的哪些位置（四角还是四边中点），每个手柄中心的像素坐标；3) 卡片下方是否有\"鸿股通\"文字标签；4) 是否可见任何弹出菜单；5) 桌面背景是正常清晰还是模糊/编辑模式样式。",
+      "sha256": "334d30d740ead3a6a0892b6c38f1dc0a0e23299fc1b2e094d87ac0bd4d81e995"
+    }
+  },
+  "analysis": {
+    "canvas": {
+      "width": 1260,
+      "height": 2720
+    },
+    "visible_components": [
+      {
+        "id": "component-1",
+        "name": "招商银行服务卡片",
+        "visual_evidence": "屏幕右侧显示的白色圆角矩形卡片，包含'招商银行'标题、股票代码'600036.SH'、红色大号数字'38.95'及涨跌幅数据。卡片四周有明显的蓝色边框和四个位于四边中点的蓝色圆形拖拽手柄，表明处于编辑或调整大小模式。",
+        "component_candidates": [
+          {
+            "name": "FormExtensionAbility",
+            "confidence": 0.95,
+            "reason": "这是HarmonyOS中用于在桌面展示服务卡片的标准组件，支持自定义布局和数据展示。"
+          },
+          {
+            "name": "Column",
+            "confidence": 0.8,
+            "reason": "卡片内部内容（标题、代码、价格）呈现垂直排列布局，适合使用Column容器。"
+          },
+          {
+            "name": "Text",
+            "confidence": 0.9,
+            "reason": "用于显示'招商银行'、'38.95'等文本和数字信息。"
+          }
+        ]
+      },
+      {
+        "id": "component-2",
+        "name": "默认自选服务卡片",
+        "visual_evidence": "屏幕左侧显示的黑色圆角矩形卡片，标题为'默认自选'，包含'上证指'和'贵州茅'的股票数据列表，右上角有'刷新'按钮。",
+        "component_candidates": [
+          {
+            "name": "FormExtensionAbility",
+            "confidence": 0.95,
+            "reason": "与右侧卡片类似，属于桌面服务卡片组件。"
+          },
+          {
+            "name": "List",
+            "confidence": 0.85,
+            "reason": "卡片内包含多行股票数据（上证指、贵州茅），适合使用List组件进行垂直列表展示。"
+          },
+          {
+            "name": "Button",
+            "confidence": 0.8,
+            "reason": "右上角的'刷新'图标和文字通常对应一个可点击的按钮组件。"
+          }
+        ]
+      },
+      {
+        "id": "component-3",
+        "name": "应用图标 (App Icon)",
+        "visual_evidence": "屏幕顶部排列的四个蓝色方形图标，分别标有'联系人'、'鸿绘'、'鸿股通'等文字，以及底部Dock栏的绿色电话图标和蓝色地球图标。",
+        "component_candidates": [
+          {
+            "name": "Image",
+            "confidence": 0.9,
+            "reason": "应用图标本质上是图像资源，通常由Image组件渲染。"
+          },
+          {
+            "name": "Text",
+            "confidence": 0.9,
+            "reason": "图标下方的应用名称由Text组件显示。"
+          },
+          {
+            "name": "GridItem",
+            "confidence": 0.85,
+            "reason": "在桌面布局中，应用图标通常作为网格布局（Grid）中的子项（GridItem）存在。"
+          }
+        ]
+      },
+      {
+        "id": "component-4",
+        "name": "状态栏 (Status Bar)",
+        "visual_evidence": "屏幕最顶部的横条区域，左侧显示时间'04:00'，右侧显示Wi-Fi、信号强度和电池电量'100'图标。",
+        "component_candidates": [
+          {
+            "name": "StatusBar",
+            "confidence": 0.95,
+            "reason": "这是系统级的状态栏区域，HarmonyOS中通常由系统自动管理，但在自定义UI中可模拟为顶部容器。"
+          },
+          {
+            "name": "Row",
+            "confidence": 0.8,
+            "reason": "状态栏内的图标和文字通常采用水平行布局（Row）。"
+          }
+        ]
+      }
+    ],
+    "global_observations": [
+      "界面处于桌面编辑模式，可见服务卡片周围的蓝色调整框和拖拽手柄。",
+      "底部存在页面指示器（三个小圆点），表明当前处于多页桌面的某一页。",
+      "背景为蓝色抽象波浪纹理壁纸。"
+    ],
+    "uncertainties": []
+  }
+}

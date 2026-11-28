@@ -1,0 +1,14 @@
+{
+  "src": [
+    "pages/Index",
+    "pages/KLinePage",
+    "pages/StockPickPage",
+    "pages/GroupDetailPage",
+    "pages/GroupManagePage",
+    "pages/AlertCenterPage",
+    "pages/AlertRuleEditPage",
+    "pages/AlertStockPickPage",
+    "widget/StockWidgetCard",
+    "widget/WatchlistWidgetCard"
+  ]
+}

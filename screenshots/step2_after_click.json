@@ -1,0 +1,125 @@
+{
+  "schemaVersion": 2,
+  "status": "ok",
+  "producer": {
+    "tool": "recognize_ui_components",
+    "model": "Qwen3_5_397B_A17B_w8a8_single",
+    "invocationId": "2b09596d-91c0-4894-b3d2-9c02c0af9aea",
+    "createdAt": "2026-11-21T07:34:28.360Z"
+  },
+  "inputs": {
+    "image": {
+      "path": "screenshots/step2_after_click.png",
+      "sha256": "f8f2d33b342dfa9ee914c2a7b1f3ee056a5930773274d8381a66d5e4f24ad593"
+    },
+    "requirements": {
+      "text": "这是HarmonyOS模拟器截图，刚刚点击了鸿股通应用的价格提醒通知。请判断：1.当前屏幕显示的是什么（通知面板/桌面/应用页面）；2.如果是应用页面，是哪个页面？页面顶部显示的股票名称和代码是什么？是否有K线蜡烛图、日K/周K/月K切换按钮？请具体描述看到的文字内容。",
+      "sha256": "526351022e807956e36e604cf8881d228e51e07d8203ce3f606d766b9d607f3e"
+    }
+  },
+  "analysis": {
+    "canvas": {
+      "width": 1260,
+      "height": 2720
+    },
+    "visible_components": [
+      {
+        "id": "component-1",
+        "name": "导航栏",
+        "visual_evidence": "屏幕顶部包含返回箭头、股票名称'招商银行'、代码'600036.SH'以及右侧的'设置提醒'文本按钮。",
+        "component_candidates": [
+          {
+            "name": "Navigation",
+            "confidence": 0.95,
+            "reason": "ArkUI 中用于页面顶部导航的标准容器，支持标题、返回按钮和自定义操作。"
+          }
+        ]
+      },
+      {
+        "id": "component-2",
+        "name": "股票行情数据展示",
+        "visual_evidence": "显示大号红色价格'39.21'，涨跌幅'+1.68%'，以及'今开'、'最高'、'最低'、'昨收'等网格状排列的文本数据。",
+        "component_candidates": [
+          {
+            "name": "Grid",
+            "confidence": 0.9,
+            "reason": "用于展示多列对齐的行情数据（如今开、最高等），Grid 组件非常适合此类布局。"
+          },
+          {
+            "name": "Text",
+            "confidence": 0.95,
+            "reason": "用于显示具体的数值和标签文本。"
+          }
+        ]
+      },
+      {
+        "id": "component-3",
+        "name": "K线周期切换按钮",
+        "visual_evidence": "中间区域有三个并排的圆角矩形按钮，分别显示'日K'、'周K'、'月K'，其中'日K'处于选中高亮状态。",
+        "component_candidates": [
+          {
+            "name": "Segment",
+            "confidence": 0.95,
+            "reason": "ArkUI 的 Segment 组件专门用于此类分段控制器，允许用户在互斥的选项（日/周/月）之间切换。"
+          },
+          {
+            "name": "Row + Button",
+            "confidence": 0.8,
+            "reason": "也可以使用行布局容器包裹多个 Button 组件来实现类似效果。"
+          }
+        ]
+      },
+      {
+        "id": "component-4",
+        "name": "K线走势图",
+        "visual_evidence": "屏幕中央占据主要区域的红绿蜡烛图（K线）以及覆盖其上的多条彩色曲线（均线）。",
+        "component_candidates": [
+          {
+            "name": "Canvas",
+            "confidence": 0.9,
+            "reason": "绘制复杂的金融K线图和均线通常需要 Canvas 组件进行自定义绘制，以获得高性能和灵活性。"
+          },
+          {
+            "name": "Chart (Custom)",
+            "confidence": 0.8,
+            "reason": "如果是基于第三方库或封装好的图表组件，则对应 Chart 类组件。"
+          }
+        ]
+      },
+      {
+        "id": "component-5",
+        "name": "成交量柱状图",
+        "visual_evidence": "K线图下方的红绿柱状图，显示每日成交量。",
+        "component_candidates": [
+          {
+            "name": "Canvas",
+            "confidence": 0.9,
+            "reason": "通常与上方的K线图共用一个 Canvas 画布或作为独立的 Canvas 组件绘制。"
+          }
+        ]
+      },
+      {
+        "id": "component-6",
+        "name": "底部操作按钮",
+        "visual_evidence": "屏幕底部有两个大按钮，左侧灰色实心按钮显示'已自选'，右侧白色描边按钮显示'设置提醒'。",
+        "component_candidates": [
+          {
+            "name": "Button",
+            "confidence": 0.95,
+            "reason": "标准的按钮组件，支持设置背景色、边框样式（如 outline）和文本内容。"
+          },
+          {
+            "name": "Row",
+            "confidence": 0.9,
+            "reason": "用于将两个按钮水平排列在底部。"
+          }
+        ]
+      }
+    ],
+    "global_observations": [
+      "这是一个典型的股票详情页面，包含头部导航、实时行情数据、K线周期切换器、K线及成交量图表、以及底部操作栏。",
+      "界面布局清晰，采用了垂直滚动布局（Column），将不同功能模块从上到下依次排列。"
+    ],
+    "uncertainties": []
+  }
+}

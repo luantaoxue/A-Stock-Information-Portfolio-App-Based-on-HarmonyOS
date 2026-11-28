@@ -1,0 +1,108 @@
+[
+  {
+    "bounds": [
+      0,
+      0,
+      1260,
+      2720
+    ],
+    "children": [
+      {
+        "id": "FormMenu_HorizontalMenuItem_sec0",
+        "type": "__Common__",
+        "bounds": [
+          472,
+          1161,
+          1174,
+          1317
+        ],
+        "children": [
+          {
+            "id": "HorizontalMenuItem_Flex_parent",
+            "type": "Flex",
+            "bounds": [
+              472,
+              1161,
+              1174,
+              1317
+            ],
+            "clickable": true,
+            "children": [
+              {
+                "id": "HorizontalMenuItem_Image_shortCut",
+                "type": "Image",
+                "bounds": [
+                  511,
+                  1200,
+                  589,
+                  1278
+                ],
+                "children": []
+              },
+              {
+                "id": "HorizontalMenuItem_Text_shortCutName",
+                "type": "Text",
+                "text": "更多卡片",
+                "bounds": [
+                  615,
+                  1209,
+                  1135,
+                  1270
+                ],
+                "children": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "FormMenu_HorizontalMenuItem_sec1",
+        "type": "__Common__",
+        "bounds": [
+          472,
+          1318,
+          1174,
+          1474
+        ],
+        "children": [
+          {
+            "id": "HorizontalMenuItem_Flex_parent",
+            "type": "Flex",
+            "bounds": [
+              472,
+              1318,
+              1174,
+              1474
+            ],
+            "clickable": true,
+            "children": [
+              {
+                "id": "HorizontalMenuItem_Image_shortCut",
+                "type": "Image",
+                "bounds": [
+                  511,
+                  1357,
+                  589,
+                  1435
+                ],
+                "children": []
+              },
+              {
+                "id": "HorizontalMenuItem_Text_shortCutName",
+                "type": "Text",
+                "text": "移除",
+                "bounds": [
+                  615,
+                  1366,
+                  1135,
+                  1427
+                ],
+                "children": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

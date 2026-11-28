@@ -1,0 +1,130 @@
+{
+  "schemaVersion": 2,
+  "status": "ok",
+  "producer": {
+    "tool": "recognize_ui_components",
+    "model": "Qwen3_5_397B_A17B_w8a8_single",
+    "invocationId": "96e87be8-7c8c-4ed1-bf95-9ff5d0dfad72",
+    "createdAt": "2026-11-27T12:52:44.253Z"
+  },
+  "inputs": {
+    "image": {
+      "path": "screenshots/verify_server_quotes.png",
+      "sha256": "9294b5733fddb374df0f4e0809415145b073d5cc65449a3fc75843a77b2f4415"
+    },
+    "requirements": {
+      "text": "这是股票应用首页。请精确读出页面上所有指数和股票的名称、当前价格、涨跌幅数值（保留两位小数）。特别注意：上证指数、深证成指、创业板指、科创50、招商银行、贵州茅台、中国平安等每一项的具体数字。",
+      "sha256": "0fbcbd899ad3734e48f2481219b8eb696c226ca587f4d8be530dede19a0ea2f2"
+    }
+  },
+  "analysis": {
+    "canvas": {
+      "width": 1260,
+      "height": 2720
+    },
+    "visible_components": [
+      {
+        "id": "component-1",
+        "name": "顶部导航栏",
+        "visual_evidence": "屏幕顶部显示时间、状态图标，以及应用标题“鸿股通”和右侧的“提醒”按钮。",
+        "component_candidates": [
+          {
+            "name": "TitleBar",
+            "confidence": 0.9,
+            "reason": "ArkUI 中用于构建顶部导航栏的标准组件，包含标题和右侧操作区。"
+          }
+        ]
+      },
+      {
+        "id": "component-2",
+        "name": "指数概览区",
+        "visual_evidence": "标题下方横向排列的四个白色卡片，分别显示上证指数、深证成指、创业板指、科创50的数值和涨跌幅。",
+        "component_candidates": [
+          {
+            "name": "Row",
+            "confidence": 0.9,
+            "reason": "用于水平排列多个指数卡片容器。"
+          },
+          {
+            "name": "Column",
+            "confidence": 0.8,
+            "reason": "每个指数卡片内部垂直排列名称、价格和涨跌幅，适合使用 Column 布局。"
+          }
+        ]
+      },
+      {
+        "id": "component-3",
+        "name": "分类标签栏",
+        "visual_evidence": "指数下方的一排胶囊状按钮，包括“我的持仓”、“科技成长”、“核心股”等，用于切换列表视图。",
+        "component_candidates": [
+          {
+            "name": "ScrollRow",
+            "confidence": 0.85,
+            "reason": "标签数量较多可能超出屏幕宽度，需要横向滚动，ScrollRow 是常用选择。"
+          },
+          {
+            "name": "Button",
+            "confidence": 0.9,
+            "reason": "每个标签（如“我的持仓”）本身是一个可点击的按钮组件，且带有选中态样式。"
+          }
+        ]
+      },
+      {
+        "id": "component-4",
+        "name": "股票列表项",
+        "visual_evidence": "屏幕主体部分垂直排列的多个条目，每个条目包含股票名称（如招商银行）、代码、现价、涨跌额和涨跌幅。",
+        "component_candidates": [
+          {
+            "name": "ListItem",
+            "confidence": 0.95,
+            "reason": "这是列表中的单个数据项，ListItem 是构建列表的标准组件。"
+          },
+          {
+            "name": "Row",
+            "confidence": 0.9,
+            "reason": "列表项内部采用左右布局（左侧名称，右侧价格），Row 组件最适合。"
+          },
+          {
+            "name": "Text",
+            "confidence": 0.9,
+            "reason": "用于显示股票名称、代码、价格数值等文本信息。"
+          }
+        ]
+      },
+      {
+        "id": "component-5",
+        "name": "悬浮操作按钮",
+        "visual_evidence": "屏幕右下角的蓝色圆形按钮，中间有一个白色的加号。",
+        "component_candidates": [
+          {
+            "name": "FloatButton",
+            "confidence": 0.95,
+            "reason": "ArkUI 中专门用于实现悬浮操作按钮（FAB）的组件。"
+          }
+        ]
+      },
+      {
+        "id": "component-6",
+        "name": "底部导航栏",
+        "visual_evidence": "屏幕最底部的三个选项卡：“自选”、“分组”、“提醒”。",
+        "component_candidates": [
+          {
+            "name": "Tabs",
+            "confidence": 0.9,
+            "reason": "底部导航通常由 Tabs 组件实现，用于在不同页面或视图间切换。"
+          },
+          {
+            "name": "TabContent",
+            "confidence": 0.85,
+            "reason": "底部每个选项（如“自选”）对应一个 TabContent 或 TabBar 中的项。"
+          }
+        ]
+      }
+    ],
+    "global_observations": [
+      "页面整体采用垂直滚动布局，顶部为固定或滚动的指数区，中部为可滚动的股票列表，底部为固定导航栏。",
+      "颜色语义明确：红色代表上涨，绿色代表下跌，符合中国股市习惯。"
+    ],
+    "uncertainties": []
+  }
+}

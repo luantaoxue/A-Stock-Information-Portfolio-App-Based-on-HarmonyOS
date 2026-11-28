@@ -1,0 +1,122 @@
+{
+  "schemaVersion": 2,
+  "status": "ok",
+  "producer": {
+    "tool": "recognize_ui_components",
+    "model": "Qwen3_5_397B_A17B_w8a8_single",
+    "invocationId": "72e2e00b-3e48-4045-91df-8b448116af44",
+    "createdAt": "2026-11-21T07:51:46.280Z"
+  },
+  "inputs": {
+    "image": {
+      "path": "screenshots/step5_card_picker.png",
+      "sha256": "370940abb55a176e34bf3c99bc452e4324532ac76a2d11f1ad5ee3c40a22b68d"
+    },
+    "requirements": {
+      "text": "这是HarmonyOS点击长按菜单\"卡片\"后的截图（画布1260×2720）。可能是卡片选择/预览页面。请描述页面内容：标题、页面上有哪些卡片（卡片名称、预览内容）、按钮（如\"添加到桌面\"）、底部导航等，并给出各卡片和按钮的位置（百分比和像素坐标）。特别注意是否有\"自选看板\"或\"股票快览\"相关卡片。",
+      "sha256": "9e70f56a08d3b8d8085dbcff65983855e05c9fdc5d31d504defb68d9293944cf"
+    }
+  },
+  "analysis": {
+    "canvas": {
+      "width": 1260,
+      "height": 2720
+    },
+    "visible_components": [
+      {
+        "id": "component-1",
+        "name": "弹窗容器",
+        "visual_evidence": "屏幕中央占据大部分区域的白色圆角矩形背景，覆盖在桌面图标之上。",
+        "component_candidates": [
+          {
+            "name": "Popup",
+            "confidence": 0.9,
+            "reason": "ArkUI 中用于显示弹出层或模态框的标准组件，符合截图中的层级和样式。"
+          }
+        ]
+      },
+      {
+        "id": "component-2",
+        "name": "弹窗标题栏",
+        "visual_evidence": "弹窗顶部左侧显示蓝色图标和“鸿股通”文字，右侧显示关闭“X”图标。",
+        "component_candidates": [
+          {
+            "name": "Row",
+            "confidence": 0.95,
+            "reason": "典型的水平布局容器，用于排列标题文本和关闭按钮。"
+          }
+        ]
+      },
+      {
+        "id": "component-3",
+        "name": "关闭按钮",
+        "visual_evidence": "弹窗右上角的圆形背景内包含“X”符号。",
+        "component_candidates": [
+          {
+            "name": "Button",
+            "confidence": 0.9,
+            "reason": "用于关闭弹窗的交互控件。"
+          }
+        ]
+      },
+      {
+        "id": "component-4",
+        "name": "卡片预览区",
+        "visual_evidence": "弹窗中间区域显示的白色圆角卡片，包含“招商银行”、“38.96”等股票数据。",
+        "component_candidates": [
+          {
+            "name": "Column",
+            "confidence": 0.85,
+            "reason": "卡片内部元素垂直排列，适合使用 Column 布局。"
+          }
+        ]
+      },
+      {
+        "id": "component-5",
+        "name": "分页指示器",
+        "visual_evidence": "弹窗底部中央有一排圆点，第一个为蓝色实心，其余为灰色空心。",
+        "component_candidates": [
+          {
+            "name": "Row",
+            "confidence": 0.9,
+            "reason": "通常由多个圆点组件水平排列组成。"
+          },
+          {
+            "name": "Swiper",
+            "confidence": 0.8,
+            "reason": "分页指示器通常与 Swiper 组件配合使用，指示当前页面位置。"
+          }
+        ]
+      },
+      {
+        "id": "component-6",
+        "name": "添加至桌面按钮",
+        "visual_evidence": "弹窗最底部的蓝色长条形按钮，文字为“添加至桌面”。",
+        "component_candidates": [
+          {
+            "name": "Button",
+            "confidence": 0.95,
+            "reason": "标准的操作按钮，用于触发添加动作。"
+          }
+        ]
+      },
+      {
+        "id": "component-7",
+        "name": "桌面应用图标",
+        "visual_evidence": "背景中可见的“联系人”、“鸿绘”、“鸿股通”等应用图标。",
+        "component_candidates": [
+          {
+            "name": "Grid",
+            "confidence": 0.8,
+            "reason": "桌面图标通常以网格形式排列。"
+          }
+        ]
+      }
+    ],
+    "global_observations": [
+      "这是一个典型的 HarmonyOS 服务卡片添加或预览界面。",
+      "界面包含应用名称、卡片内容预览、分页指示以及确认添加的操作按钮。"
+    ],
+    "uncertainties": []
+  }
+}

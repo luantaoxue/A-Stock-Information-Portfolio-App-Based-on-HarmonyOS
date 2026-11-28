@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 2,
+  "status": "ok",
+  "producer": {
+    "tool": "recognize_ui_components",
+    "model": "Qwen3_5_397B_A17B_w8a8_single",
+    "invocationId": "d73ad9e5-7d27-43e8-bca5-d0f39799bdbf",
+    "createdAt": "2026-11-27T12:57:29.183Z"
+  },
+  "inputs": {
+    "image": {
+      "path": "screenshots/verify_desktop_cards2.png",
+      "sha256": "8e3dc85a44b0d3aa964ad3d0d0399e5d3bf17cbfd69676128fb4e3678e0bea98"
+    },
+    "requirements": {
+      "text": "判断这是手机桌面还是应用页面。如果是桌面，请OCR提取所有服务卡片内的文字数字：卡片标题、股票名称、价格、涨跌幅的具体数值（例如\"招商银行 42.58 -1.84%\"或\"上证指数 3606.49\"）。逐条列出所有可见的名称与数字，不要分析组件结构。",
+      "sha256": "800d2cfa8cf3bfee9c1a62aada6ae8a428be14c2463b10e3889ca4c1ca2b5370"
+    }
+  },
+  "analysis": {
+    "canvas": {
+      "width": 1260,
+      "height": 2720
+    },
+    "visible_components": [
+      {
+        "id": "component-1",
+        "name": "自选看板服务卡片",
+        "visual_evidence": "屏幕中部显示的白色圆角矩形区域，标题为“自选看板”，包含“上证指数”、“招商银行”等股票名称、价格及涨跌幅数据列表。",
+        "component_candidates": [
+          {
+            "name": "ServiceWidget",
+            "confidence": 0.95,
+            "reason": "该区域具有典型的桌面服务卡片（Service Widget）特征，用于展示应用（鸿股通）的实时数据概览，ArkUI 中对应 ServiceWidget 组件。"
+          },
+          {
+            "name": "List",
+            "confidence": 0.85,
+            "reason": "卡片内部内容为垂直排列的股票数据行，适合使用 List 或 ForEach 循环渲染 Text 组件来展示。"
+          }
+        ]
+      },
+      {
+        "id": "component-2",
+        "name": "招商银行个股卡片",
+        "visual_evidence": "屏幕右下方显示的白色圆角矩形区域，展示“招商银行”的大号价格“42.58”及涨跌幅信息。",
+        "component_candidates": [
+          {
+            "name": "ServiceWidget",
+            "confidence": 0.95,
+            "reason": "这是另一个尺寸或样式的桌面服务卡片，用于展示单只股票的详细信息，属于 ServiceWidget 范畴。"
+          },
+          {
+            "name": "Column",
+            "confidence": 0.8,
+            "reason": "卡片内部布局为垂直排列的文本信息，底层实现通常使用 Column 容器。"
+          }
+        ]
+      },
+      {
+        "id": "component-3",
+        "name": "应用图标 (联系人/鸿绘/鸿股通)",
+        "visual_evidence": "屏幕顶部排列的三个蓝色方形图标，下方分别标注“联系人”、“鸿绘”、“鸿股通”。",
+        "component_candidates": [
+          {
+            "name": "Grid",
+            "confidence": 0.9,
+            "reason": "桌面图标通常以网格形式排列，ArkUI 中使用 Grid 组件来管理此类布局。"
+          },
+          {
+            "name": "Image",
+            "confidence": 0.85,
+            "reason": "图标本身是图像资源，使用 Image 组件加载显示。"
+          }
+        ]
+      },
+      {
+        "id": "component-4",
+        "name": "底部导航栏 (Dock)",
+        "visual_evidence": "屏幕最底部的灰色半透明区域，包含电话和网络图标。",
+        "component_candidates": [
+          {
+            "name": "Row",
+            "confidence": 0.9,
+            "reason": "底部图标水平排列，通常使用 Row 容器进行布局。"
+          },
+          {
+            "name": "Tabs",
+            "confidence": 0.6,
+            "reason": "如果这是应用内的底部导航，可能对应 Tabs 组件，但在桌面语境下更可能是固定的 Row 布局。"
+          }
+        ]
+      }
+    ],
+    "global_observations": [
+      "这是一个手机桌面（Home Screen）界面，背景为蓝色渐变壁纸。",
+      "界面包含多个“鸿股通”相关的服务卡片（Service Widgets），展示了股票行情数据。",
+      "顶部状态栏显示时间 08:57 和电池电量。",
+      "底部有页面指示器（Page Indicator），表明存在多屏桌面。"
+    ],
+    "uncertainties": []
+  }
+}

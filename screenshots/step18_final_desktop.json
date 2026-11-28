@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 2,
+  "status": "ok",
+  "producer": {
+    "tool": "recognize_ui_components",
+    "model": "Qwen3_5_397B_A17B_w8a8_single",
+    "invocationId": "6d8edc1a-696a-46a0-8256-2ccbeb381290",
+    "createdAt": "2026-11-21T08:14:29.614Z"
+  },
+  "inputs": {
+    "image": {
+      "path": "screenshots/step18_final_desktop.png",
+      "sha256": "49767c703249384fd9da57e156092de8fb4b496d6c51f621112de72aff09957c"
+    },
+    "requirements": {
+      "text": "这是HarmonyOS桌面最终状态截图（1260×2720）。请描述：1) 桌面上可见哪些服务卡片（每张卡片的标题、显示的数据内容、大致位置和尺寸）；2) 卡片数据是否为股票/指数行情；3) 页面指示器显示桌面共几页。",
+      "sha256": "9803352353bb77872d042357e3f93c9ff9a0c86fd853edf03123e72fdb469868"
+    }
+  },
+  "analysis": {
+    "canvas": {
+      "width": 1260,
+      "height": 2720
+    },
+    "visible_components": [
+      {
+        "id": "component-1",
+        "name": "自选看板服务卡片",
+        "visual_evidence": "屏幕上方显示一个白色圆角矩形卡片，标题为“自选看板”，内容包含“上证指数”、“招商银行”等股票名称、数值及涨跌幅百分比，底部标注“鸿股通”。",
+        "component_candidates": [
+          {
+            "name": "ServiceWidget",
+            "confidence": 0.95,
+            "reason": "该组件是典型的桌面服务卡片，用于展示实时股票行情数据，符合 HarmonyOS ServiceWidget 的设计规范。"
+          }
+        ]
+      },
+      {
+        "id": "component-2",
+        "name": "页面指示器",
+        "visual_evidence": "屏幕底部中央有四个小圆点，其中第三个为实心，表示当前位于第三页。",
+        "component_candidates": [
+          {
+            "name": "Indicator",
+            "confidence": 0.9,
+            "reason": "用于指示多页桌面中的当前页位置，符合 Indicator 组件功能。"
+          }
+        ]
+      },
+      {
+        "id": "component-3",
+        "name": "电话应用图标",
+        "visual_evidence": "屏幕底部左侧有一个绿色背景、白色电话听筒图标的方形应用图标。",
+        "component_candidates": [
+          {
+            "name": "AppIcon",
+            "confidence": 0.95,
+            "reason": "标准的应用程序启动图标，符合 AppIcon 组件特征。"
+          }
+        ]
+      },
+      {
+        "id": "component-4",
+        "name": "鸿股通应用图标",
+        "visual_evidence": "屏幕底部右侧有一个蓝色地球网格图案的方形应用图标，位于电话图标右侧。",
+        "component_candidates": [
+          {
+            "name": "AppIcon",
+            "confidence": 0.95,
+            "reason": "标准的应用程序启动图标，符合 AppIcon 组件特征。"
+          }
+        ]
+      },
+      {
+        "id": "component-5",
+        "name": "状态栏",
+        "visual_evidence": "屏幕顶部显示时间“04:14”，右侧有信号、Wi-Fi、电池电量（100%）等系统状态图标。",
+        "component_candidates": [
+          {
+            "name": "StatusBar",
+            "confidence": 0.9,
+            "reason": "系统级状态栏，显示时间与设备状态，符合 StatusBar 组件定义。"
+          }
+        ]
+      }
+    ],
+    "global_observations": [
+      "桌面共显示一页服务卡片（自选看板），其余区域为空白壁纸。",
+      "页面指示器显示当前为第3页（共4页）。",
+      "卡片数据为股票/指数行情，包含上证指数、深证成指、创业板指及个股涨跌幅。"
+    ],
+    "uncertainties": []
+  }
+}

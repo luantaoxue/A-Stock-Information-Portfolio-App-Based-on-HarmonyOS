@@ -1,0 +1,32 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "鸿股通股票行情应用"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "鸿股通主入口"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "鸿股通"
+    },
+    {
+      "name": "EntryFormAbility_label",
+      "value": "鸿股通卡片"
+    },
+    {
+      "name": "EntryFormAbility_desc",
+      "value": "桌面行情卡片提供方"
+    },
+    {
+      "name": "internet_reason",
+      "value": "用于获取实时行情数据"
+    },
+    {
+      "name": "vibrate_reason",
+      "value": "行情提醒到达时振动提示"
+    }
+  ]
+}

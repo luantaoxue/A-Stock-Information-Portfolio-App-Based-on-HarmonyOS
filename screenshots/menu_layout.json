@@ -1,0 +1,164 @@
+[
+  {
+    "bounds": [
+      0,
+      0,
+      1260,
+      2720
+    ],
+    "children": [
+      {
+        "id": "AppIconMenu_AppMenu_longPressMenu",
+        "type": "__Common__",
+        "bounds": [
+          456,
+          481,
+          1184,
+          820
+        ],
+        "children": [
+          {
+            "type": "MenuItem",
+            "bounds": [
+              469,
+              494,
+              1171,
+              651
+            ],
+            "clickable": true,
+            "children": [
+              {
+                "id": "AppMenu_HorizontalMenuItem_fixedMenu0",
+                "type": "__Common__",
+                "bounds": [
+                  469,
+                  494,
+                  1171,
+                  650
+                ],
+                "children": [
+                  {
+                    "type": "Flex",
+                    "bounds": [
+                      469,
+                      494,
+                      1171,
+                      650
+                    ],
+                    "longClickable": true,
+                    "children": [
+                      {
+                        "id": "AppMenu_Image_nullShortCut",
+                        "type": "Image",
+                        "bounds": [
+                          508,
+                          533,
+                          586,
+                          611
+                        ],
+                        "children": []
+                      },
+                      {
+                        "id": "AppMenu_Text_shortCutName",
+                        "type": "Text",
+                        "text": "卡片",
+                        "bounds": [
+                          612,
+                          542,
+                          1132,
+                          603
+                        ],
+                        "children": []
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "MenuItem",
+            "bounds": [
+              469,
+              651,
+              1171,
+              807
+            ],
+            "clickable": true,
+            "children": [
+              {
+                "id": "AppMenu_HorizontalMenuItem_fixedMenu1",
+                "type": "__Common__",
+                "bounds": [
+                  469,
+                  651,
+                  1171,
+                  807
+                ],
+                "children": [
+                  {
+                    "type": "Flex",
+                    "bounds": [
+                      469,
+                      651,
+                      1171,
+                      807
+                    ],
+                    "longClickable": true,
+                    "children": [
+                      {
+                        "id": "AppMenu_Image_nullShortCut",
+                        "type": "Image",
+                        "bounds": [
+                          508,
+                          690,
+                          586,
+                          768
+                        ],
+                        "children": []
+                      },
+                      {
+                        "id": "AppMenu_Text_shortCutName",
+                        "type": "Text",
+                        "text": "卸载",
+                        "bounds": [
+                          612,
+                          699,
+                          1132,
+                          760
+                        ],
+                        "children": []
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "LongPressImage",
+        "type": "Image",
+        "bounds": [
+          976,
+          247,
+          1184,
+          455
+        ],
+        "children": []
+      },
+      {
+        "id": "AppIcon_Image_com.example.myapplicationEntryAbilityentry0_undefined_0_PressMask_Canvas",
+        "type": "Canvas",
+        "bounds": [
+          976,
+          247,
+          1184,
+          455
+        ],
+        "children": []
+      }
+    ]
+  }
+]

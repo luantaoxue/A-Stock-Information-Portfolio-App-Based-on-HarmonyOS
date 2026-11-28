@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 2,
+  "status": "ok",
+  "producer": {
+    "tool": "recognize_ui_components",
+    "model": "Qwen3_5_397B_A17B_w8a8_single",
+    "invocationId": "cf012136-3c18-49fc-944c-c592f522ed09",
+    "createdAt": "2026-11-27T12:53:29.113Z"
+  },
+  "inputs": {
+    "image": {
+      "path": "screenshots/verify_server_quotes.png",
+      "sha256": "9294b5733fddb374df0f4e0809415145b073d5cc65449a3fc75843a77b2f4415"
+    },
+    "requirements": {
+      "text": "请做OCR文字提取，不要分析组件结构。以列表形式逐行输出页面上可见的每一条行情文字：名称、代码、价格数字、涨跌幅百分数。必须给出精确数字，例如\"上证指数 3606.49 +3.73%\"这样的格式。包括顶部四个指数卡片和下方股票列表每一行。",
+      "sha256": "9d255d26c02b339fa4786e6e87a9153cdb22f254c13abce4860a1147f811be8b"
+    }
+  },
+  "analysis": {
+    "canvas": {
+      "width": 1260,
+      "height": 2720
+    },
+    "visible_components": [
+      {
+        "id": "component-1",
+        "name": "顶部指数卡片",
+        "visual_evidence": "顶部横向排列的四个白色圆角矩形卡片，分别显示上证指数、深证成指、创业板指、科创50的数值和涨跌幅。",
+        "component_candidates": [
+          {
+            "name": "Row",
+            "confidence": 0.9,
+            "reason": "用于水平排列多个指数卡片容器。"
+          },
+          {
+            "name": "Column",
+            "confidence": 0.9,
+            "reason": "每个卡片内部垂直排列指数名称、数值和涨跌幅。"
+          },
+          {
+            "name": "Text",
+            "confidence": 0.95,
+            "reason": "用于显示具体的指数名称、价格和百分比数据。"
+          }
+        ]
+      },
+      {
+        "id": "component-2",
+        "name": "分类标签栏",
+        "visual_evidence": "位于指数卡片下方的一排胶囊状按钮，包括“我的持仓”、“科技成长”、“核心股”等，其中“我的持仓”为蓝色高亮状态。",
+        "component_candidates": [
+          {
+            "name": "Scroll",
+            "confidence": 0.8,
+            "reason": "如果标签数量超出屏幕宽度，通常需要滚动容器。"
+          },
+          {
+            "name": "Button",
+            "confidence": 0.9,
+            "reason": "用于实现可点击的分类切换功能，具有选中态样式。"
+          },
+          {
+            "name": "Text",
+            "confidence": 0.95,
+            "reason": "显示标签名称。"
+          }
+        ]
+      },
+      {
+        "id": "component-3",
+        "name": "股票列表项",
+        "visual_evidence": "页面主体部分垂直排列的多个白色卡片，每个卡片包含股票名称（如招商银行）、代码、现价、涨跌额和涨跌幅。",
+        "component_candidates": [
+          {
+            "name": "List",
+            "confidence": 0.95,
+            "reason": "用于展示垂直滚动的长列表数据。"
+          },
+          {
+            "name": "ListItem",
+            "confidence": 0.95,
+            "reason": "列表中的每一项股票数据容器。"
+          },
+          {
+            "name": "Row",
+            "confidence": 0.9,
+            "reason": "列表项内部采用左右布局，左侧为名称代码，右侧为价格数据。"
+          },
+          {
+            "name": "Text",
+            "confidence": 0.95,
+            "reason": "显示股票名称、代码、价格数值。"
+          }
+        ]
+      },
+      {
+        "id": "component-4",
+        "name": "底部导航栏",
+        "visual_evidence": "屏幕最底部的三个选项卡：“自选”、“分组”、“提醒”，其中“自选”处于选中状态。",
+        "component_candidates": [
+          {
+            "name": "Tabs",
+            "confidence": 0.9,
+            "reason": "标准的底部导航切换组件。"
+          },
+          {
+            "name": "TabContent",
+            "confidence": 0.9,
+            "reason": "定义每个导航项的内容和样式。"
+          },
+          {
+            "name": "Text",
+            "confidence": 0.95,
+            "reason": "显示导航标题。"
+          }
+        ]
+      },
+      {
+        "id": "component-5",
+        "name": "悬浮添加按钮",
+        "visual_evidence": "右下角的蓝色圆形按钮，中间有一个白色的加号。",
+        "component_candidates": [
+          {
+            "name": "FloatButton",
+            "confidence": 0.95,
+            "reason": "ArkUI 中专门用于实现悬浮操作按钮的组件。"
+          }
+        ]
+      }
+    ],
+    "global_observations": [
+      "页面整体采用垂直布局，顶部为状态栏和标题，中部为可滚动的内容区域（指数概览 + 股票列表），底部为固定导航栏。",
+      "色彩使用上，红色代表上涨，绿色代表下跌，符合中国股市惯例。"
+    ],
+    "uncertainties": []
+  }
+}

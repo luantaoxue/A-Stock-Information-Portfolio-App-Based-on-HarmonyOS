@@ -1,0 +1,43 @@
+{
+  "forms": [
+    {
+      "name": "StockWidgetCard",
+      "description": "单只股票实时行情",
+      "src": "./ets/widget/StockWidgetCard.ets",
+      "uiSyntax": "arkts",
+      "window": {
+        "designWidth": 720
+      },
+      "colorMode": "auto",
+      "isDefault": true,
+      "updateEnabled": true,
+      "updateDuration": 1,
+      "resizable": true,
+      "defaultDimension": "2*2",
+      "supportDimensions": [
+        "2*2",
+        "2*4"
+      ]
+    },
+    {
+      "name": "WatchlistWidgetCard",
+      "description": "自选股与指数看板",
+      "src": "./ets/widget/WatchlistWidgetCard.ets",
+      "uiSyntax": "arkts",
+      "window": {
+        "designWidth": 720
+      },
+      "colorMode": "auto",
+      "isDefault": false,
+      "updateEnabled": true,
+      "updateDuration": 1,
+      "resizable": true,
+      "defaultDimension": "2*4",
+      "supportDimensions": [
+        "2*2",
+        "2*4",
+        "4*4"
+      ]
+    }
+  ]
+}

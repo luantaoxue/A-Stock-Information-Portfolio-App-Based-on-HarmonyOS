@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 2,
+  "status": "ok",
+  "producer": {
+    "tool": "recognize_ui_components",
+    "model": "Qwen3_5_397B_A17B_w8a8_single",
+    "invocationId": "2f8a6f47-8e79-4c48-a8b5-13df5722a679",
+    "createdAt": "2026-11-21T07:49:31.316Z"
+  },
+  "inputs": {
+    "image": {
+      "path": "screenshots/step4_our_icon_menu.png",
+      "sha256": "649d0fb7254f9dd07afe1cbee9e94955b960bbfc3486cad2a03505556e920096"
+    },
+    "requirements": {
+      "text": "这是HarmonyOS桌面长按应用图标后的弹窗菜单截图（画布1260×2720）。请列出菜单中所有选项的文字及其在截图中的大致位置（百分比和像素坐标），特别注意是否有\"服务卡片\"或\"卡片\"相关选项。同时说明弹窗相对于长按图标（图标在右上区域）的位置。",
+      "sha256": "70305bb7f947f4669d7821bce17f932567fbd2c4e4aa292ec330da80bbdfd757"
+    }
+  },
+  "analysis": {
+    "canvas": {
+      "width": 1260,
+      "height": 2720
+    },
+    "visible_components": [
+      {
+        "id": "component-1",
+        "name": "卡片",
+        "visual_evidence": "弹窗菜单中的第一个选项，左侧有文档图标，右侧文字为“卡片”。",
+        "component_candidates": [
+          {
+            "name": "ListItem",
+            "confidence": 0.9,
+            "reason": "在ArkUI中，此类菜单项通常由ListItem组件构建，内部包含Icon和Text组件。"
+          }
+        ]
+      },
+      {
+        "id": "component-2",
+        "name": "卸载",
+        "visual_evidence": "弹窗菜单中的第二个选项，左侧有垃圾桶图标，右侧文字为“卸载”。",
+        "component_candidates": [
+          {
+            "name": "ListItem",
+            "confidence": 0.9,
+            "reason": "同上，作为菜单列表中的独立项，适合使用ListItem组件。"
+          }
+        ]
+      },
+      {
+        "id": "component-3",
+        "name": "弹窗背景",
+        "visual_evidence": "包含上述选项的圆角矩形半透明容器，位于应用图标下方。",
+        "component_candidates": [
+          {
+            "name": "Popup",
+            "confidence": 0.95,
+            "reason": "这是典型的长按或点击触发的上下文菜单，在ArkUI中通常使用Popup组件来实现悬浮层效果。"
+          },
+          {
+            "name": "Column",
+            "confidence": 0.8,
+            "reason": "Popup内部通常使用Column布局来垂直排列菜单项。"
+          }
+        ]
+      }
+    ],
+    "global_observations": [
+      "这是一个典型的桌面应用长按菜单（Context Menu），包含“卡片”和“卸载”两个功能入口。",
+      "菜单项之间有一条细微的分隔线，通常由Divider组件实现。"
+    ],
+    "uncertainties": []
+  }
+}

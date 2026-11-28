@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 2,
+  "status": "ok",
+  "producer": {
+    "tool": "recognize_ui_components",
+    "model": "Qwen3_5_397B_A17B_w8a8_single",
+    "invocationId": "14fe799d-5d2a-4d0d-81c7-e5f7b2b22f89",
+    "createdAt": "2026-11-21T07:54:15.493Z"
+  },
+  "inputs": {
+    "image": {
+      "path": "screenshots/step7_card_longpress.png",
+      "sha256": "0c475acb21e4d53388e493b6ba96a5508c9083b3290b07460c03cca64b0ed84f"
+    },
+    "requirements": {
+      "text": "这是HarmonyOS桌面长按服务卡片后的截图（画布1260×2720）。被长按的卡片在右上方（约x 630-1230, y 582-1176），显示招商银行38.95。请仔细判断：1) 卡片是否出现选中/编辑状态（如四角出现圆形拖拽手柄、边缘高亮虚线框）；2) 四角手柄的像素坐标（左上/右上/左下/右下）；3) 是否弹出菜单（菜单选项文字）；4) 桌面是否进入编辑模式（图标消失/模糊背景等）。",
+      "sha256": "fa24641b5ceb44103bbd1c89efd26da1c8699fbed28356a5f5f094f3c00e01da"
+    }
+  },
+  "analysis": {
+    "canvas": {
+      "width": 1260,
+      "height": 2720
+    },
+    "visible_components": [
+      {
+        "id": "component-1",
+        "name": "服务卡片 (Service Widget)",
+        "visual_evidence": "屏幕右上方显示的白色圆角矩形区域，包含'招商银行'、'38.95'等文本信息，且四周有蓝色边框和拖拽手柄。",
+        "component_candidates": [
+          {
+            "name": "Card",
+            "confidence": 0.95,
+            "reason": "ArkUI 中用于展示服务卡片的标准容器组件，支持圆角、阴影及内容布局。"
+          }
+        ]
+      },
+      {
+        "id": "component-2",
+        "name": "编辑状态指示器 (Edit Handles)",
+        "visual_evidence": "卡片四边中点出现的蓝色圆形手柄，以及卡片周围的蓝色边框，表明卡片处于被选中或编辑状态。",
+        "component_candidates": [
+          {
+            "name": "Border",
+            "confidence": 0.8,
+            "reason": "用于绘制卡片周围的蓝色边框。"
+          },
+          {
+            "name": "Circle",
+            "confidence": 0.8,
+            "reason": "用于绘制四角的蓝色圆形拖拽手柄。"
+          }
+        ]
+      },
+      {
+        "id": "component-3",
+        "name": "操作菜单 (Action Menu)",
+        "visual_evidence": "卡片下方弹出的半透明圆角矩形面板，包含'更多卡片'和'移除'两个选项。",
+        "component_candidates": [
+          {
+            "name": "Menu",
+            "confidence": 0.9,
+            "reason": "ArkUI 中用于展示上下文操作选项的组件，通常包含列表项。"
+          },
+          {
+            "name": "Popup",
+            "confidence": 0.85,
+            "reason": "用于在特定位置弹出浮层内容，符合菜单的视觉表现。"
+          }
+        ]
+      },
+      {
+        "id": "component-4",
+        "name": "菜单项 (Menu Item)",
+        "visual_evidence": "菜单中的'更多卡片'和'移除'行，包含图标和文本。",
+        "component_candidates": [
+          {
+            "name": "ListItem",
+            "confidence": 0.9,
+            "reason": "菜单通常由列表构成，每一项对应一个 ListItem。"
+          },
+          {
+            "name": "Row",
+            "confidence": 0.8,
+            "reason": "菜单项内部通常使用 Row 布局来排列图标和文本。"
+          }
+        ]
+      },
+      {
+        "id": "component-5",
+        "name": "文本 (Text)",
+        "visual_evidence": "卡片内的'招商银行'、'38.95'以及菜单中的'更多卡片'、'移除'等文字。",
+        "component_candidates": [
+          {
+            "name": "Text",
+            "confidence": 0.95,
+            "reason": "ArkUI 中用于显示文本内容的基础组件。"
+          }
+        ]
+      }
+    ],
+    "global_observations": [
+      "界面处于桌面编辑模式，背景模糊，特定服务卡片被高亮选中。",
+      "卡片周围出现蓝色边框和拖拽手柄，表明支持调整大小或移动。",
+      "下方弹出操作菜单，提供'更多卡片'和'移除'功能。"
+    ],
+    "uncertainties": []
+  }
+}

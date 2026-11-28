@@ -1,0 +1,615 @@
+[
+  {
+    "bounds": [
+      0,
+      0,
+      1260,
+      2720
+    ],
+    "children": [
+      {
+        "id": "session11",
+        "type": "WindowScene",
+        "bounds": [
+          0,
+          127,
+          1260,
+          2720
+        ],
+        "children": [
+          {
+            "id": "SCBDesktop_Image_container",
+            "type": "EffectComponent",
+            "bounds": [
+              0,
+              127,
+              1260,
+              2720
+            ],
+            "children": [
+              {
+                "id": "SCBDesktop_Flex_Desktop",
+                "type": "Flex",
+                "bounds": [
+                  0,
+                  127,
+                  1260,
+                  2720
+                ],
+                "clickable": true,
+                "longClickable": true,
+                "children": [
+                  {
+                    "id": "SCBDesktop_Column_PageDesktopLayout",
+                    "type": "Column",
+                    "bounds": [
+                      0,
+                      127,
+                      1260,
+                      2369
+                    ],
+                    "children": [
+                      {
+                        "type": "__Common__",
+                        "bounds": [
+                          0,
+                          127,
+                          1260,
+                          2369
+                        ],
+                        "longClickable": true,
+                        "children": [
+                          {
+                            "id": "GridSwiper_stack_snap",
+                            "type": "Stack",
+                            "bounds": [
+                              0,
+                              127,
+                              1260,
+                              2369
+                            ],
+                            "children": [
+                              {
+                                "id": "GridSwiper_Stack_Swiper",
+                                "type": "Swiper",
+                                "bounds": [
+                                  0,
+                                  127,
+                                  1260,
+                                  2369
+                                ],
+                                "scrollable": true,
+                                "children": [
+                                  {
+                                    "id": "SwiperPage_Grid_WorkSpace_2",
+                                    "type": "Grid",
+                                    "bounds": [
+                                      30,
+                                      229,
+                                      1230,
+                                      2179
+                                    ],
+                                    "children": [
+                                      {
+                                        "id": "SwiperPage_GridItem_[com.example.myapplication__2053671848_undefined___0,2]",
+                                        "type": "GridItem",
+                                        "bounds": [
+                                          30,
+                                          229,
+                                          1230,
+                                          879
+                                        ],
+                                        "longClickable": true,
+                                        "children": [
+                                          {
+                                            "id": "SwiperPage_FormItem_com.example.myapplication_2053671848",
+                                            "type": "RelativeContainer",
+                                            "bounds": [
+                                              30,
+                                              257,
+                                              1230,
+                                              851
+                                            ],
+                                            "children": [
+                                              {
+                                                "id": "FormItem_com.example.myapplication_2053671848column",
+                                                "type": "Stack",
+                                                "bounds": [
+                                                  73,
+                                                  257,
+                                                  1187,
+                                                  771
+                                                ],
+                                                "clickable": true,
+                                                "longClickable": true,
+                                                "children": [
+                                                  {
+                                                    "type": "__Common__",
+                                                    "bounds": [
+                                                      73,
+                                                      257,
+                                                      1187,
+                                                      771
+                                                    ],
+                                                    "clickable": true,
+                                                    "children": [
+                                                      {
+                                                        "id": "FormItem_com.example.myapplication_2053671848",
+                                                        "type": "Stack",
+                                                        "bounds": [
+                                                          73,
+                                                          257,
+                                                          1187,
+                                                          771
+                                                        ],
+                                                        "children": [
+                                                          {
+                                                            "type": "NodeContainer",
+                                                            "bounds": [
+                                                              73,
+                                                              257,
+                                                              1187,
+                                                              771
+                                                            ],
+                                                            "clickable": true,
+                                                            "children": [
+                                                              {
+                                                                "id": "CommonForm_FormComponent_3",
+                                                                "type": "FormComponent",
+                                                                "bounds": [
+                                                                  73,
+                                                                  257,
+                                                                  1187,
+                                                                  771
+                                                                ],
+                                                                "clickable": true,
+                                                                "children": [
+                                                                  {
+                                                                    "type": "root",
+                                                                    "bounds": [
+                                                                      73,
+                                                                      257,
+                                                                      1187,
+                                                                      771
+                                                                    ],
+                                                                    "longClickable": true,
+                                                                    "children": [
+                                                                      {
+                                                                        "type": "Column",
+                                                                        "bounds": [
+                                                                          73,
+                                                                          257,
+                                                                          1187,
+                                                                          771
+                                                                        ],
+                                                                        "clickable": true,
+                                                                        "children": [
+                                                                          {
+                                                                            "type": "Text",
+                                                                            "text": "自选看板",
+                                                                            "bounds": [
+                                                                              112,
+                                                                              296,
+                                                                              269,
+                                                                              342
+                                                                            ],
+                                                                            "children": []
+                                                                          },
+                                                                          {
+                                                                            "type": "Text",
+                                                                            "text": "16:09",
+                                                                            "bounds": [
+                                                                              1073,
+                                                                              302,
+                                                                              1148,
+                                                                              336
+                                                                            ],
+                                                                            "children": []
+                                                                          },
+                                                                          {
+                                                                            "type": "Text",
+                                                                            "text": "上证指数",
+                                                                            "bounds": [
+                                                                              112,
+                                                                              381,
+                                                                              816,
+                                                                              423
+                                                                            ],
+                                                                            "children": []
+                                                                          },
+                                                                          {
+                                                                            "type": "Text",
+                                                                            "text": "3348.83",
+                                                                            "bounds": [
+                                                                              829,
+                                                                              381,
+                                                                              960,
+                                                                              423
+                                                                            ],
+                                                                            "children": []
+                                                                          },
+                                                                          {
+                                                                            "type": "Text",
+                                                                            "text": "-0.93%",
+                                                                            "bounds": [
+                                                                              960,
+                                                                              381,
+                                                                              1149,
+                                                                              423
+                                                                            ],
+                                                                            "children": []
+                                                                          },
+                                                                          {
+                                                                            "type": "Text",
+                                                                            "text": "深证成指",
+                                                                            "bounds": [
+                                                                              112,
+                                                                              436,
+                                                                              796,
+                                                                              478
+                                                                            ],
+                                                                            "children": []
+                                                                          },
+                                                                          {
+                                                                            "type": "Text",
+                                                                            "text": "10389.82",
+                                                                            "bounds": [
+                                                                              809,
+                                                                              436,
+                                                                              960,
+                                                                              478
+                                                                            ],
+                                                                            "children": []
+                                                                          },
+                                                                          {
+                                                                            "type": "Text",
+                                                                            "text": "-0.58%",
+                                                                            "bounds": [
+                                                                              960,
+                                                                              436,
+                                                                              1149,
+                                                                              478
+                                                                            ],
+                                                                            "children": []
+                                                                          },
+                                                                          {
+                                                                            "type": "Text",
+                                                                            "text": "创业板指",
+                                                                            "bounds": [
+                                                                              112,
+                                                                              491,
+                                                                              816,
+                                                                              533
+                                                                            ],
+                                                                            "children": []
+                                                                          },
+                                                                          {
+                                                                            "type": "Text",
+                                                                            "text": "2109.35",
+                                                                            "bounds": [
+                                                                              829,
+                                                                              491,
+                                                                              960,
+                                                                              533
+                                                                            ],
+                                                                            "children": []
+                                                                          },
+                                                                          {
+                                                                            "type": "Text",
+                                                                            "text": "-1.93%",
+                                                                            "bounds": [
+                                                                              960,
+                                                                              491,
+                                                                              1149,
+                                                                              533
+                                                                            ],
+                                                                            "children": []
+                                                                          },
+                                                                          {
+                                                                            "type": "Text",
+                                                                            "text": "招商银行",
+                                                                            "bounds": [
+                                                                              112,
+                                                                              572,
+                                                                              857,
+                                                                              614
+                                                                            ],
+                                                                            "children": []
+                                                                          },
+                                                                          {
+                                                                            "type": "Text",
+                                                                            "text": "39.49",
+                                                                            "bounds": [
+                                                                              870,
+                                                                              572,
+                                                                              960,
+                                                                              614
+                                                                            ],
+                                                                            "children": []
+                                                                          },
+                                                                          {
+                                                                            "type": "Text",
+                                                                            "text": "+2.41%",
+                                                                            "bounds": [
+                                                                              960,
+                                                                              572,
+                                                                              1149,
+                                                                              614
+                                                                            ],
+                                                                            "children": []
+                                                                          },
+                                                                          {
+                                                                            "type": "Text",
+                                                                            "text": "中国平安",
+                                                                            "bounds": [
+                                                                              112,
+                                                                              627,
+                                                                              857,
+                                                                              669
+                                                                            ],
+                                                                            "children": []
+                                                                          },
+                                                                          {
+                                                                            "type": "Text",
+                                                                            "text": "51.87",
+                                                                            "bounds": [
+                                                                              870,
+                                                                              627,
+                                                                              960,
+                                                                              669
+                                                                            ],
+                                                                            "children": []
+                                                                          },
+                                                                          {
+                                                                            "type": "Text",
+                                                                            "text": "-0.83%",
+                                                                            "bounds": [
+                                                                              960,
+                                                                              627,
+                                                                              1149,
+                                                                              669
+                                                                            ],
+                                                                            "children": []
+                                                                          },
+                                                                          {
+                                                                            "type": "Text",
+                                                                            "text": "长江电力",
+                                                                            "bounds": [
+                                                                              112,
+                                                                              682,
+                                                                              857,
+                                                                              724
+                                                                            ],
+                                                                            "children": []
+                                                                          },
+                                                                          {
+                                                                            "type": "Text",
+                                                                            "text": "28.69",
+                                                                            "bounds": [
+                                                                              870,
+                                                                              682,
+                                                                              960,
+                                                                              724
+                                                                            ],
+                                                                            "children": []
+                                                                          },
+                                                                          {
+                                                                            "type": "Text",
+                                                                            "text": "+0.96%",
+                                                                            "bounds": [
+                                                                              960,
+                                                                              682,
+                                                                              1149,
+                                                                              724
+                                                                            ],
+                                                                            "children": []
+                                                                          }
+                                                                        ]
+                                                                      }
+                                                                    ]
+                                                                  }
+                                                                ]
+                                                              }
+                                                            ]
+                                                          }
+                                                        ]
+                                                      }
+                                                    ]
+                                                  }
+                                                ]
+                                              },
+                                              {
+                                                "id": "AppName_text__鸿股通_mwq4qr57ka1mj3fnlqm",
+                                                "type": "Text",
+                                                "text": "鸿股通",
+                                                "bounds": [
+                                                  558,
+                                                  782,
+                                                  702,
+                                                  828
+                                                ],
+                                                "children": []
+                                              }
+                                            ]
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "id": "SwiperIndicator_indicator",
+                                "type": "Stack",
+                                "bounds": [
+                                  552,
+                                  2268,
+                                  708,
+                                  2294
+                                ],
+                                "children": [
+                                  {
+                                    "id": "SwiperIndicator_ic_negative_screen_indicator",
+                                    "type": "Image",
+                                    "bounds": [
+                                      552,
+                                      2268,
+                                      572,
+                                      2294
+                                    ],
+                                    "children": []
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "SCBDesktop_Column_smartDock",
+                    "type": "Column",
+                    "bounds": [
+                      0,
+                      2369,
+                      1260,
+                      2720
+                    ],
+                    "longClickable": true,
+                    "children": [
+                      {
+                        "id": "ResidentLayout",
+                        "type": "Stack",
+                        "bounds": [
+                          0,
+                          2369,
+                          1260,
+                          2636
+                        ],
+                        "children": [
+                          {
+                            "id": "SmartDock_V_ResidentLayout_Rect_placeholder",
+                            "type": "Column",
+                            "bounds": [
+                              536,
+                              2408,
+                              725,
+                              2597
+                            ],
+                            "hitTestBehavior": "None",
+                            "children": []
+                          },
+                          {
+                            "id": "ResidentLayout_AppItem_com.ohos.contactscom.ohos.contacts.MainAbility_Wrap",
+                            "type": "ListItem",
+                            "bounds": [
+                              385,
+                              2408,
+                              574,
+                              2597
+                            ],
+                            "children": [
+                              {
+                                "id": "ResidentLayout_AppItem_com.ohos.contactscom.ohos.contacts.MainAbility",
+                                "type": "ListItem",
+                                "bounds": [
+                                  385,
+                                  2408,
+                                  574,
+                                  2597
+                                ],
+                                "children": [
+                                  {
+                                    "id": "Container_AppIcon_Image_com.ohos.contactscom.ohos.contacts.MainAbilityentry0_undefined_1",
+                                    "type": "RelativeContainer",
+                                    "bounds": [
+                                      385,
+                                      2408,
+                                      574,
+                                      2597
+                                    ],
+                                    "clickable": true,
+                                    "children": [
+                                      {
+                                        "id": "AppIcon_Image_com.ohos.contactscom.ohos.contacts.MainAbilityentry0_undefined_1",
+                                        "type": "Image",
+                                        "bounds": [
+                                          385,
+                                          2408,
+                                          574,
+                                          2597
+                                        ],
+                                        "clickable": true,
+                                        "longClickable": true,
+                                        "children": []
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "id": "ResidentLayout_AppItem_com.huawei.hmos.browser_Wrap",
+                            "type": "ListItem",
+                            "bounds": [
+                              685,
+                              2408,
+                              874,
+                              2597
+                            ],
+                            "children": [
+                              {
+                                "id": "ResidentLayout_AppItem_com.huawei.hmos.browser",
+                                "type": "ListItem",
+                                "bounds": [
+                                  685,
+                                  2408,
+                                  874,
+                                  2597
+                                ],
+                                "children": [
+                                  {
+                                    "id": "Container_AppIcon_Image_com.huawei.hmos.browserMainAbilityentry0_undefined_1",
+                                    "type": "RelativeContainer",
+                                    "bounds": [
+                                      685,
+                                      2408,
+                                      874,
+                                      2597
+                                    ],
+                                    "clickable": true,
+                                    "children": [
+                                      {
+                                        "id": "AppIcon_Image_com.huawei.hmos.browserMainAbilityentry0_undefined_1",
+                                        "type": "Image",
+                                        "bounds": [
+                                          685,
+                                          2408,
+                                          874,
+                                          2597
+                                        ],
+                                        "clickable": true,
+                                        "longClickable": true,
+                                        "children": []
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

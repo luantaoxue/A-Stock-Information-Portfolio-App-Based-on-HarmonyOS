@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 2,
+  "status": "ok",
+  "producer": {
+    "tool": "recognize_ui_components",
+    "model": "Qwen3_5_397B_A17B_w8a8_single",
+    "invocationId": "8c690e31-c7cd-4378-828a-af38baf35ac9",
+    "createdAt": "2026-11-21T08:02:32.054Z"
+  },
+  "inputs": {
+    "image": {
+      "path": "screenshots/step11_menu_closed.png",
+      "sha256": "55d21bf1585e3711778e88e7b450a97493a915bd762670b38b0328fda363135f"
+    },
+    "requirements": {
+      "text": "HarmonyOS桌面截图（1260×2720）。只需回答：1) 菜单（更多卡片/移除）是否已消失？2) 右侧招商银行卡片是否仍有蓝色边框+四边中点圆形手柄（编辑选中态）？3) 卡片下方是否还有\"鸿股通\"小字标签？请给出手柄可见性结论。",
+      "sha256": "eb7cd2fb731226f0ac1c4399517e39316a3403c175e08daa4232720b0b7378ec"
+    }
+  },
+  "analysis": {
+    "canvas": {
+      "width": 1260,
+      "height": 2720
+    },
+    "visible_components": [
+      {
+        "id": "component-1",
+        "name": "状态栏",
+        "visual_evidence": "屏幕顶部显示时间04:02，以及右侧的Wi-Fi、信号和电池图标。",
+        "component_candidates": [
+          {
+            "name": "StatusBar",
+            "confidence": 1,
+            "reason": "ArkUI中用于显示系统状态信息的标准组件。"
+          }
+        ]
+      },
+      {
+        "id": "component-2",
+        "name": "应用图标网格",
+        "visual_evidence": "屏幕上方排列的四个蓝色图标（联系人、鸿绘、鸿股通等）。",
+        "component_candidates": [
+          {
+            "name": "Grid",
+            "confidence": 0.9,
+            "reason": "用于展示规则排列的图标集合。"
+          },
+          {
+            "name": "Image",
+            "confidence": 0.8,
+            "reason": "用于显示图标图形。"
+          }
+        ]
+      },
+      {
+        "id": "component-3",
+        "name": "服务卡片（Widget）",
+        "visual_evidence": "屏幕中间的两个大尺寸卡片，左侧为黑色背景的股票列表，右侧为白色背景的个股详情。",
+        "component_candidates": [
+          {
+            "name": "Stack",
+            "confidence": 0.9,
+            "reason": "用于卡片内部内容的层叠布局。"
+          },
+          {
+            "name": "Column",
+            "confidence": 0.9,
+            "reason": "用于卡片内垂直排列文本和数字。"
+          },
+          {
+            "name": "Text",
+            "confidence": 1,
+            "reason": "用于显示股票名称、价格、涨跌幅等文本信息。"
+          }
+        ]
+      },
+      {
+        "id": "component-4",
+        "name": "底部Dock栏",
+        "visual_evidence": "屏幕底部的灰色区域，包含电话和浏览器图标。",
+        "component_candidates": [
+          {
+            "name": "Row",
+            "confidence": 0.9,
+            "reason": "用于水平排列底部图标。"
+          },
+          {
+            "name": "Image",
+            "confidence": 0.8,
+            "reason": "用于显示Dock栏中的应用图标。"
+          }
+        ]
+      },
+      {
+        "id": "component-5",
+        "name": "页面指示器",
+        "visual_evidence": "Dock栏上方有三个小圆点，指示当前页面位置。",
+        "component_candidates": [
+          {
+            "name": "Indicator",
+            "confidence": 0.95,
+            "reason": "ArkUI中专门用于显示分页或轮播指示点的组件。"
+          }
+        ]
+      }
+    ],
+    "global_observations": [
+      "界面呈现典型的HarmonyOS桌面布局，包含应用图标、服务卡片（Service Widgets）和底部Dock栏。",
+      "卡片下方有“鸿股通”文字标签，表明卡片来源或服务名称。"
+    ],
+    "uncertainties": []
+  }
+}

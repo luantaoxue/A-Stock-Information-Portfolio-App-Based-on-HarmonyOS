@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 2,
+  "status": "ok",
+  "producer": {
+    "tool": "recognize_ui_components",
+    "model": "Qwen3_5_397B_A17B_w8a8_single",
+    "invocationId": "42219b6c-cba2-48d8-96de-619eeb423451",
+    "createdAt": "2026-11-21T08:06:48.917Z"
+  },
+  "inputs": {
+    "image": {
+      "path": "screenshots/step13_formcenter_p2.png",
+      "sha256": "b30b337bbf8ae127567703d285e5f748f86e93b11142be89a1699cbd7122b68e"
+    },
+    "requirements": {
+      "text": "这是HarmonyOS表单中心（更多卡片）页面向左滑动后的截图（1260×2720）。顶部标题\"鸿股通\"。请回答：1) 当前页面显示的卡片预览：卡片尺寸（宽/高相对屏幕）、卡片内容文字（股票名/价格/涨跌幅等）；2) 底部分页指示器有几个圆点、当前第几个高亮；3) 是否还有\"添加至桌面\"按钮；4) 右侧是否露出下一页卡片的边缘。",
+      "sha256": "8cc129d8ca374dded61595e7e9c6de702c5927e08eb60bfccef2d48fa9b6e921"
+    }
+  },
+  "analysis": {
+    "canvas": {
+      "width": 1260,
+      "height": 2720
+    },
+    "visible_components": [
+      {
+        "id": "component-1",
+        "name": "弹窗/模态框",
+        "visual_evidence": "屏幕中央占据大部分区域的白色圆角矩形面板，包含标题、关闭按钮和底部操作栏。",
+        "component_candidates": [
+          {
+            "name": "Dialog",
+            "confidence": 0.95,
+            "reason": "ArkUI 中用于显示模态对话框的标准组件，符合覆盖在内容之上的视觉特征。"
+          }
+        ]
+      },
+      {
+        "id": "component-2",
+        "name": "关闭按钮",
+        "visual_evidence": "弹窗右上角的圆形背景内包含一个 'X' 符号。",
+        "component_candidates": [
+          {
+            "name": "Button",
+            "confidence": 0.9,
+            "reason": "用于触发关闭弹窗的交互，通常使用 Button 组件包裹 Image 或 Icon。"
+          }
+        ]
+      },
+      {
+        "id": "component-3",
+        "name": "股票卡片",
+        "visual_evidence": "弹窗中间显示的白色圆角矩形区域，包含'招商银行'、'39.13'等股票数据。",
+        "component_candidates": [
+          {
+            "name": "Column",
+            "confidence": 0.85,
+            "reason": "卡片内部通常使用 Column 布局来垂直排列标题、代码和价格信息。"
+          },
+          {
+            "name": "ListItem",
+            "confidence": 0.7,
+            "reason": "如果该卡片是列表的一部分，可能使用 ListItem 组件。"
+          }
+        ]
+      },
+      {
+        "id": "component-4",
+        "name": "分页指示器",
+        "visual_evidence": "弹窗底部有一排圆点，其中一个为蓝色高亮，其余为灰色。",
+        "component_candidates": [
+          {
+            "name": "Indicator",
+            "confidence": 0.95,
+            "reason": "ArkUI 专门用于显示轮播或分页状态的组件，视觉形态完全匹配。"
+          }
+        ]
+      },
+      {
+        "id": "component-5",
+        "name": "添加至桌面按钮",
+        "visual_evidence": "弹窗最底部的蓝色长条形按钮，文字为'添加至桌面'。",
+        "component_candidates": [
+          {
+            "name": "Button",
+            "confidence": 0.95,
+            "reason": "标准的操作按钮，具有明显的背景色和圆角，用于触发动作。"
+          }
+        ]
+      },
+      {
+        "id": "component-6",
+        "name": "背景应用图标",
+        "visual_evidence": "弹窗后方模糊背景中可见'联系人'、'鸿绘'、'鸿股通'等应用图标。",
+        "component_candidates": [
+          {
+            "name": "Grid",
+            "confidence": 0.8,
+            "reason": "桌面图标通常以网格形式排列，使用 Grid 组件布局。"
+          },
+          {
+            "name": "Image",
+            "confidence": 0.9,
+            "reason": "图标本身是图片资源。"
+          }
+        ]
+      }
+    ],
+    "global_observations": [
+      "界面呈现典型的 HarmonyOS 服务卡片预览或添加流程。",
+      "弹窗内容展示了具体的股票行情数据（招商银行）。",
+      "底部存在分页指示器，暗示可能存在多个卡片样式供选择。"
+    ],
+    "uncertainties": [
+      "无法确定背景中的应用图标网格具体使用的是 Grid 还是 Flex 布局，只能推测。",
+      "无法确定股票卡片内部的具体排版是纯 Column 还是包含 Stack 等复杂布局。"
+    ]
+  }
+}
